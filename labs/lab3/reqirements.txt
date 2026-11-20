@@ -1,0 +1,9 @@
+huggingface_hub
+pandas
+numpy
+matplotlib
+nltk
+spacy>=3.8,<3.9
+pymorphy3
+scikit-learn
+gensim

@@ -1,0 +1,219 @@
+split,id,label_id,label
+train,0,safety_justice,Безопасность и правопорядок
+train,1,safety_justice,Безопасность и правопорядок
+train,2,economy_finance,Экономика и финансы
+train,3,environment_resources,Экология и природные ресурсы
+train,4,environment_resources,Экология и природные ресурсы
+train,5,integrated_development,Комплексное развитие территории
+train,6,integrated_development,Комплексное развитие территории
+train,7,integrated_development,Комплексное развитие территории
+train,8,integrated_development,Комплексное развитие территории
+train,9,integrated_development,Комплексное развитие территории
+train,10,integrated_development,Комплексное развитие территории
+train,11,economy_finance,Экономика и финансы
+train,12,housing_infrastructure,ЖКХ и инфраструктура
+train,13,housing_infrastructure,ЖКХ и инфраструктура
+train,14,housing_infrastructure,ЖКХ и инфраструктура
+train,15,economy_finance,Экономика и финансы
+train,16,economy_finance,Экономика и финансы
+train,17,safety_justice,Безопасность и правопорядок
+train,18,safety_justice,Безопасность и правопорядок
+train,19,housing_infrastructure,ЖКХ и инфраструктура
+train,20,housing_infrastructure,ЖКХ и инфраструктура
+train,21,social_health,Социальная политика и здравоохранение
+train,22,social_health,Социальная политика и здравоохранение
+train,23,economy_finance,Экономика и финансы
+train,24,education_culture,Образование и культура
+train,25,education_culture,Образование и культура
+train,26,education_culture,Образование и культура
+train,27,education_culture,Образование и культура
+train,28,housing_infrastructure,ЖКХ и инфраструктура
+train,29,social_health,Социальная политика и здравоохранение
+train,30,social_health,Социальная политика и здравоохранение
+train,31,social_health,Социальная политика и здравоохранение
+train,32,education_culture,Образование и культура
+train,33,education_culture,Образование и культура
+train,34,public_administration,Муниципальное управление
+train,35,economy_finance,Экономика и финансы
+train,36,safety_justice,Безопасность и правопорядок
+train,37,housing_infrastructure,ЖКХ и инфраструктура
+train,38,social_health,Социальная политика и здравоохранение
+train,39,economy_finance,Экономика и финансы
+train,40,economy_finance,Экономика и финансы
+train,41,economy_finance,Экономика и финансы
+train,42,housing_infrastructure,ЖКХ и инфраструктура
+train,43,housing_infrastructure,ЖКХ и инфраструктура
+train,44,housing_infrastructure,ЖКХ и инфраструктура
+train,45,education_culture,Образование и культура
+train,46,education_culture,Образование и культура
+train,47,education_culture,Образование и культура
+train,48,education_culture,Образование и культура
+train,49,safety_justice,Безопасность и правопорядок
+train,50,safety_justice,Безопасность и правопорядок
+train,51,safety_justice,Безопасность и правопорядок
+train,52,social_health,Социальная политика и здравоохранение
+train,53,economy_finance,Экономика и финансы
+train,54,economy_finance,Экономика и финансы
+train,55,housing_infrastructure,ЖКХ и инфраструктура
+train,56,public_administration,Муниципальное управление
+train,57,safety_justice,Безопасность и правопорядок
+train,58,social_health,Социальная политика и здравоохранение
+train,59,housing_infrastructure,ЖКХ и инфраструктура
+train,60,public_administration,Муниципальное управление
+train,61,housing_infrastructure,ЖКХ и инфраструктура
+train,62,education_culture,Образование и культура
+train,63,safety_justice,Безопасность и правопорядок
+train,64,safety_justice,Безопасность и правопорядок
+train,65,housing_infrastructure,ЖКХ и инфраструктура
+train,66,housing_infrastructure,ЖКХ и инфраструктура
+train,67,housing_infrastructure,ЖКХ и инфраструктура
+train,68,housing_infrastructure,ЖКХ и инфраструктура
+train,69,housing_infrastructure,ЖКХ и инфраструктура
+train,70,education_culture,Образование и культура
+train,71,safety_justice,Безопасность и правопорядок
+train,72,safety_justice,Безопасность и правопорядок
+train,73,social_health,Социальная политика и здравоохранение
+train,74,social_health,Социальная политика и здравоохранение
+train,75,housing_infrastructure,ЖКХ и инфраструктура
+train,76,housing_infrastructure,ЖКХ и инфраструктура
+train,77,public_administration,Муниципальное управление
+train,78,education_culture,Образование и культура
+train,79,education_culture,Образование и культура
+train,80,housing_infrastructure,ЖКХ и инфраструктура
+train,81,housing_infrastructure,ЖКХ и инфраструктура
+train,82,public_administration,Муниципальное управление
+train,83,public_administration,Муниципальное управление
+train,84,education_culture,Образование и культура
+train,85,economy_finance,Экономика и финансы
+train,86,economy_finance,Экономика и финансы
+train,87,integrated_development,Комплексное развитие территории
+train,88,environment_resources,Экология и природные ресурсы
+train,89,social_health,Социальная политика и здравоохранение
+train,90,social_health,Социальная политика и здравоохранение
+train,91,social_health,Социальная политика и здравоохранение
+train,92,housing_infrastructure,ЖКХ и инфраструктура
+train,93,housing_infrastructure,ЖКХ и инфраструктура
+train,94,housing_infrastructure,ЖКХ и инфраструктура
+train,95,education_culture,Образование и культура
+train,96,education_culture,Образование и культура
+train,97,integrated_development,Комплексное развитие территории
+train,98,integrated_development,Комплексное развитие территории
+train,99,integrated_development,Комплексное развитие территории
+train,100,integrated_development,Комплексное развитие территории
+train,101,economy_finance,Экономика и финансы
+train,102,integrated_development,Комплексное развитие территории
+train,103,integrated_development,Комплексное развитие территории
+train,104,integrated_development,Комплексное развитие территории
+train,105,integrated_development,Комплексное развитие территории
+train,106,integrated_development,Комплексное развитие территории
+train,107,safety_justice,Безопасность и правопорядок
+train,108,economy_finance,Экономика и финансы
+train,109,economy_finance,Экономика и финансы
+train,110,housing_infrastructure,ЖКХ и инфраструктура
+train,111,housing_infrastructure,ЖКХ и инфраструктура
+train,112,safety_justice,Безопасность и правопорядок
+train,113,economy_finance,Экономика и финансы
+train,114,social_health,Социальная политика и здравоохранение
+train,115,education_culture,Образование и культура
+train,116,education_culture,Образование и культура
+train,117,education_culture,Образование и культура
+train,118,economy_finance,Экономика и финансы
+train,119,public_administration,Муниципальное управление
+train,120,public_administration,Муниципальное управление
+train,121,housing_infrastructure,ЖКХ и инфраструктура
+train,122,housing_infrastructure,ЖКХ и инфраструктура
+train,123,housing_infrastructure,ЖКХ и инфраструктура
+train,124,housing_infrastructure,ЖКХ и инфраструктура
+train,125,housing_infrastructure,ЖКХ и инфраструктура
+train,126,social_health,Социальная политика и здравоохранение
+train,127,education_culture,Образование и культура
+train,128,education_culture,Образование и культура
+train,129,housing_infrastructure,ЖКХ и инфраструктура
+train,130,housing_infrastructure,ЖКХ и инфраструктура
+train,131,housing_infrastructure,ЖКХ и инфраструктура
+train,132,housing_infrastructure,ЖКХ и инфраструктура
+train,133,housing_infrastructure,ЖКХ и инфраструктура
+train,134,housing_infrastructure,ЖКХ и инфраструктура
+train,135,housing_infrastructure,ЖКХ и инфраструктура
+train,136,housing_infrastructure,ЖКХ и инфраструктура
+train,137,integrated_development,Комплексное развитие территории
+train,138,economy_finance,Экономика и финансы
+train,139,economy_finance,Экономика и финансы
+train,140,economy_finance,Экономика и финансы
+train,141,economy_finance,Экономика и финансы
+train,142,economy_finance,Экономика и финансы
+train,143,safety_justice,Безопасность и правопорядок
+train,144,safety_justice,Безопасность и правопорядок
+train,145,integrated_development,Комплексное развитие территории
+train,146,integrated_development,Комплексное развитие территории
+train,147,integrated_development,Комплексное развитие территории
+train,148,economy_finance,Экономика и финансы
+train,149,economy_finance,Экономика и финансы
+train,150,economy_finance,Экономика и финансы
+train,151,economy_finance,Экономика и финансы
+train,152,housing_infrastructure,ЖКХ и инфраструктура
+train,153,housing_infrastructure,ЖКХ и инфраструктура
+train,154,safety_justice,Безопасность и правопорядок
+train,155,economy_finance,Экономика и финансы
+train,156,social_health,Социальная политика и здравоохранение
+train,157,economy_finance,Экономика и финансы
+train,158,housing_infrastructure,ЖКХ и инфраструктура
+train,159,housing_infrastructure,ЖКХ и инфраструктура
+train,160,integrated_development,Комплексное развитие территории
+train,161,public_administration,Муниципальное управление
+train,162,safety_justice,Безопасность и правопорядок
+train,163,education_culture,Образование и культура
+train,164,education_culture,Образование и культура
+train,165,education_culture,Образование и культура
+train,166,safety_justice,Безопасность и правопорядок
+train,167,safety_justice,Безопасность и правопорядок
+train,168,safety_justice,Безопасность и правопорядок
+train,169,public_administration,Муниципальное управление
+train,170,social_health,Социальная политика и здравоохранение
+train,171,social_health,Социальная политика и здравоохранение
+train,172,education_culture,Образование и культура
+train,173,social_health,Социальная политика и здравоохранение
+train,174,social_health,Социальная политика и здравоохранение
+train,175,education_culture,Образование и культура
+train,176,education_culture,Образование и культура
+train,177,education_culture,Образование и культура
+train,178,education_culture,Образование и культура
+train,179,housing_infrastructure,ЖКХ и инфраструктура
+train,180,social_health,Социальная политика и здравоохранение
+train,181,economy_finance,Экономика и финансы
+train,182,housing_infrastructure,ЖКХ и инфраструктура
+train,183,public_administration,Муниципальное управление
+train,184,public_administration,Муниципальное управление
+train,185,public_administration,Муниципальное управление
+train,186,housing_infrastructure,ЖКХ и инфраструктура
+train,187,housing_infrastructure,ЖКХ и инфраструктура
+test,0,integrated_development,Комплексное развитие территории
+test,1,integrated_development,Комплексное развитие территории
+test,2,safety_justice,Безопасность и правопорядок
+test,3,safety_justice,Безопасность и правопорядок
+test,4,integrated_development,Комплексное развитие территории
+test,5,integrated_development,Комплексное развитие территории
+test,6,integrated_development,Комплексное развитие территории
+test,7,integrated_development,Комплексное развитие территории
+test,8,safety_justice,Безопасность и правопорядок
+test,9,integrated_development,Комплексное развитие территории
+test,10,social_health,Социальная политика и здравоохранение
+test,11,housing_infrastructure,ЖКХ и инфраструктура
+test,12,public_administration,Муниципальное управление
+test,13,social_health,Социальная политика и здравоохранение
+test,14,social_health,Социальная политика и здравоохранение
+test,15,social_health,Социальная политика и здравоохранение
+test,16,housing_infrastructure,ЖКХ и инфраструктура
+test,17,safety_justice,Безопасность и правопорядок
+test,18,safety_justice,Безопасность и правопорядок
+test,19,safety_justice,Безопасность и правопорядок
+test,20,integrated_development,Комплексное развитие территории
+test,21,integrated_development,Комплексное развитие территории
+test,22,integrated_development,Комплексное развитие территории
+test,23,housing_infrastructure,ЖКХ и инфраструктура
+test,24,housing_infrastructure,ЖКХ и инфраструктура
+test,25,education_culture,Образование и культура
+test,26,integrated_development,Комплексное развитие территории
+test,27,integrated_development,Комплексное развитие территории
+test,28,housing_infrastructure,ЖКХ и инфраструктура
+test,29,housing_infrastructure,ЖКХ и инфраструктура
