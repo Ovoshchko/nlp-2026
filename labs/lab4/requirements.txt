@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+gensim
+matplotlib
+torch
+transformers>=4.46,<5
+accelerate>=0.26,<2
